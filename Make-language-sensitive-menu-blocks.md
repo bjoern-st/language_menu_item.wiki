@@ -8,9 +8,6 @@ function TEMPLATE_preprocess_block(&$variables) {
   global $language;
   $langcode = $language->langcode;
 
-  dpm($variables);
-  dpm($variables['block']);
-
   if ($variables['theme_hook_original'] == 'THEME_YOUR_BLOCK_NAME') {
 
     foreach ($variables['content'] as $key => $value) {
